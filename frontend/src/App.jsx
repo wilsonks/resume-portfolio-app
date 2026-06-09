@@ -11,6 +11,8 @@ import SkillsSection from "./components/sections/SkillsSection";
 import ProjectsSection from "./components/sections/ProjectsSection";
 import ExperienceSection from "./components/sections/ExperienceSection";
 import ContactSection from "./components/sections/ContactSection";
+import CertificationsSection from "./components/sections/CertificationsSection";
+
 import { portfolioData } from "./data/portfolioData";
 
 const App = () => {
@@ -54,6 +56,8 @@ const App = () => {
       <ProjectsSection projects={portfolioData.projects} />
       <SectionDivider />
       <ExperienceSection experience={portfolioData.experience} />
+      <SectionDivider />
+      <CertificationsSection certifications={portfolioData.certifications} />
       <SectionDivider />
       <ContactSection profile={portfolioData.profile} />
       <Footer />

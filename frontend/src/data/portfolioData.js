@@ -13,6 +13,39 @@ export const portfolioData = {
     resumeUrl: "#",
   },
 
+  certifications: [
+    {
+      id: 1,
+      name: "AWS Cloud Practitioner",
+      issuer: "Amazon Web Services",
+      date: "2025",
+      credentialUrl:
+        "https://www.credly.com/badges/a9a9ec9a-c6c3-44ce-9bc0-edde23a8f48b/public_url",
+      badge: "AWS",
+      colorScheme: "orange",
+    },
+    {
+      id: 2,
+      name: "Microsoft Azure AZ-900",
+      issuer: "Microsoft",
+      date: "2025",
+      credentialUrl:
+        "https://learn.microsoft.com/en-gb/users/wilsonksam-5933/credentials/26ebf738a69a055a",
+      badge: "Azure",
+      colorScheme: "blue",
+    },
+    {
+      id: 3,
+      name: "Microsoft Azure AI-900",
+      issuer: "Microsoft",
+      date: "2026",
+      credentialUrl:
+        "https://learn.microsoft.com/en-gb/users/wilsonksam-5933/credentials/b3eef060a92195d7",
+      badge: "Azure AI",
+      colorScheme: "blue",
+    },
+  ],
+
   socials: [
     { label: "GitHub", url: "https://github.com/wilsonks" },
     { label: "LinkedIn", url: "https://linkedin.com/in/wilsonks" },
