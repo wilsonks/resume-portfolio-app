@@ -34,3 +34,8 @@ build/
 
 ### Frontend ###
 /frontend/node_modules/
+
+## Terraform ###
+terraform.tfstate.backup
+.terraform/
+.terraform.lock.hcl
